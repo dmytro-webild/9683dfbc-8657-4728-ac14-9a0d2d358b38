@@ -77,7 +77,7 @@ export default function LandingPage() {
           href: "#features",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/french-restaurant-scene-paris-france-sidewalk-cafe_1101-2310.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/french-restaurant-scene-paris-france-sidewalk-cafe_1101-2310.jpg?_wi=1"
       imageAlt="Lavash Restaurant terrace and rustic atmosphere"
       mediaAnimation="slide-up"
       avatars={[
@@ -205,7 +205,7 @@ export default function LandingPage() {
           price: "$18",
           rating: 5,
           reviewCount: "120",
-          imageSrc: "http://img.b2bpic.net/free-photo/turkish-delight-rahat-lokum-with-hazelnuts-yellow-plate_114579-59339.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/turkish-delight-rahat-lokum-with-hazelnuts-yellow-plate_114579-59339.jpg?_wi=1",
         },
         {
           id: "p2",
@@ -214,7 +214,7 @@ export default function LandingPage() {
           price: "$15",
           rating: 5,
           reviewCount: "85",
-          imageSrc: "http://img.b2bpic.net/free-photo/daiquiri-cocktails-with-lime-slices_23-2149486837.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/daiquiri-cocktails-with-lime-slices_23-2149486837.jpg?_wi=1",
         },
         {
           id: "p3",
@@ -223,7 +223,7 @@ export default function LandingPage() {
           price: "$12",
           rating: 5,
           reviewCount: "92",
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-yummy-honey-cake-different-slices-light_140725-129598.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-yummy-honey-cake-different-slices-light_140725-129598.jpg?_wi=1",
         },
         {
           id: "p4",
@@ -271,7 +271,7 @@ export default function LandingPage() {
           quote: "Truly a romantic escape.",
           tag: "Lunch",
           avatarSrc: "http://img.b2bpic.net/free-photo/adorable-lovely-woman-fashion-clothes-is-sitting-open-air-cafe-is-using-smartphone-waiting-friends-city-lights-background_291650-842.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/french-restaurant-scene-paris-france-sidewalk-cafe_1101-2310.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/french-restaurant-scene-paris-france-sidewalk-cafe_1101-2310.jpg?_wi=2",
           imageAlt: "happy diner portrait restaurant",
         },
         {
@@ -293,7 +293,7 @@ export default function LandingPage() {
           quote: "A hidden gem in the country.",
           tag: "Brunch",
           avatarSrc: "http://img.b2bpic.net/free-photo/portrait-woman-enjoying-fresh-cheese_52683-110429.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/turkish-delight-rahat-lokum-with-hazelnuts-yellow-plate_114579-59339.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/turkish-delight-rahat-lokum-with-hazelnuts-yellow-plate_114579-59339.jpg?_wi=2",
           imageAlt: "happy diner portrait restaurant",
         },
         {
@@ -304,7 +304,7 @@ export default function LandingPage() {
           quote: "Kids loved the garden vibe.",
           tag: "Dinner",
           avatarSrc: "http://img.b2bpic.net/free-photo/two-female-friends-cafe_23-2148721131.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/daiquiri-cocktails-with-lime-slices_23-2149486837.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/daiquiri-cocktails-with-lime-slices_23-2149486837.jpg?_wi=2",
           imageAlt: "happy diner portrait restaurant",
         },
         {
@@ -315,7 +315,7 @@ export default function LandingPage() {
           quote: "The wine list is top notch.",
           tag: "Lunch",
           avatarSrc: "http://img.b2bpic.net/free-photo/girl-sitting-table-holding-mobile-phone-indoors_171337-17097.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-yummy-honey-cake-different-slices-light_140725-129598.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-yummy-honey-cake-different-slices-light_140725-129598.jpg?_wi=2",
           imageAlt: "happy diner portrait restaurant",
         },
       ]}
